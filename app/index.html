@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrueDeal — Black Friday Deal Finder 2026</title>
+<meta name="description" content="30 real Black Friday and Cyber Monday deals, checked 28 Nov 2026, with the sale price, the usual price and an honest verdict on whether each one is really a deal.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">BLACK FRIDAY · CYBER MONDAY · 2026</p>
+    <h1>TrueDeal</h1>
+    <p class="sub">Thirty real deals, checked by hand on 28 November 2026. Every card shows the sale price, the usual price, the store link and an honest verdict — because most “70% off” tags are not what they seem.</p>
+    <p class="stats"><span><strong>30</strong> deals</span><span><strong>5</strong> stores</span><span><strong>6</strong> categories</span><span>Biggest cut <strong>68% off</strong></span></p>
+  </div>
+</header>
+
+<section class="controls wrap" aria-label="Find deals">
+  <input id="search" type="search" placeholder="Search deals — try “OLED”, “Dyson”, “AirPods”…">
+  <div id="chips" class="chips" role="group" aria-label="Category"></div>
+  <div class="filters">
+    <label>Store
+      <select id="store">
+        <option value="All">All stores</option>
+      </select>
+    </label>
+    <label>Minimum discount
+      <select id="discount">
+        <option value="0">Any discount</option>
+        <option value="15">15% off or more</option>
+        <option value="30">30% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="sort">
+        <option value="discount">Biggest discount</option>
+        <option value="saving">Biggest saving ($)</option>
+        <option value="price-asc">Lowest price</option>
+        <option value="price-desc">Highest price</option>
+      </select>
+    </label>
+    <label class="check"><input id="real-only" type="checkbox"> Real deals only (30%+ off)</label>
+  </div>
+  <p id="count" class="count"></p>
+</section>
+
+<main id="app" class="wrap"></main>
+
+<section class="howto wrap">
+  <h2>How we judge a deal</h2>
+  <ol>
+    <li><strong>Check the price at the store</strong> (or in a deals roundup that names the store) on the day it is listed — every card says when and where.</li>
+    <li><strong>Compare with the store’s own usual price</strong>, not a made-up “was” price. 50%+ off is a <em>Real deal</em>, 30–49% is also real, 15–29% is solid, under 15% is a small cut.</li>
+    <li><strong>Say what the number hides.</strong> A bundle can be a real deal at 9% off; a 68% tag can sit on an inflated list price. The note on each card says so.</li>
+  </ol>
+  <p class="fine">Prices move fast in Black Friday week and stock runs out. Confirm the price on the store page before you buy. This page loads no trackers and makes no network requests of its own — the only links out are the “See it at” buttons to the stores.</p>
+</section>
+
+<footer class="wrap">
+  <p>TrueDeal — built for make.fun’s “Build the best real Black Friday deal finder” bounty. Deals checked 28 Nov 2026 from Amazon, Best Buy, Walmart, Target and Dell listings and the roundups that report them (The Shortcut, CNN Underscored, AppleInsider, Popular Science, TradingView/Benzinga, ComicBook, Product Bible, GamesRadar, Koupon). Sale ends: Best Buy doorbusters 28 Nov, Walmart &amp; Target 29 Nov, Amazon 30 Nov (Cyber Monday).</p>
+</footer>
+</body>
+</html>
